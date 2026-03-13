@@ -10,8 +10,8 @@ threshold_pt = 10e-12
 min_channels = 10
 
 # -------- LOAD DATA --------
-topdir = '/data/MEGLANG/SPIN/Raw_data/SPIN_MEG/C109/'
-fname = op.join(topdir, 'GOPAVXNI_SPiN_20260213_001.ds')
+topdir = '/data/'
+fname = op.join(topdir, '.ds')
 
 raw = mne.io.read_raw_ctf(
     fname,
@@ -107,7 +107,7 @@ clean_raw.filter(1., None)
 # -------- SAVE --------
 # stitched_fname = op.join(
 #     topdir,
-#     'GOPAVXNI_SPiN_20260213_001_stitched3.fif'
+#     '.fif'
 # )
 # clean_raw.save(stitched_fname, overwrite=True)
 
